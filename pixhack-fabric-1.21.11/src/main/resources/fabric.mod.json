@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "pixhack",
+  "version": "${version}",
+  "name": "PixHack - Hacker Packet",
+  "description": "Utility-Mod fuer Minecraft 1.21.11 (Fabric) & PaperMC: Survival-Fly mit PaperMC Anti-Kick Bypass, NoFall, Blick-TP, Koordinaten-TP und Creative-Umschalter (Menue auf Rechts-Shift).",
+  "authors": [
+    "PixHack"
+  ],
+  "license": "MIT",
+  "icon": "assets/pixhack/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.pixhack.PixHackClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
